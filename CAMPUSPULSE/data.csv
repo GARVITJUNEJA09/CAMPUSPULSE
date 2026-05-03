@@ -1,0 +1,501 @@
+feedback,category,sentiment
+Hostel standard.,Canteen,Neutral
+Assignments are fair and educational.,Infrastructure,Positive
+Hostel is clean.,Canteen,Positive
+Hostel dirty.,Infrastructure,Negative
+Course is interesting and useful.,Assignments,Positive
+Library okay.,Hostel,Neutral
+Good infrastructure.,Course Content,Positive
+Library has all books.,Teaching Quality,Positive
+Best college experience.,Faculty Support,Positive
+Exams test real knowledge.,Assignments,Positive
+Assignments are fair and educational.,Faculty Support,Positive
+Canteen food is tasty.,Canteen,Positive
+Course is average.,Course Content,Neutral
+Good infrastructure.,Overall Experience,Positive
+Canteen food bad.,Course Content,Negative
+"Great teacher, explains well.",Hostel,Positive
+Exams test real knowledge.,Exams,Positive
+Library lacks books.,Course Content,Negative
+Course is boring and useless.,Overall Experience,Negative
+Worst experience.,Overall Experience,Negative
+Hostel dirty.,Exams,Negative
+Hostel dirty.,Canteen,Negative
+Course is interesting and useful.,Infrastructure,Positive
+No faculty support.,Infrastructure,Negative
+"Great teacher, explains well.",Faculty Support,Positive
+Hostel standard.,Faculty Support,Neutral
+Hostel is clean.,Teaching Quality,Positive
+Assignments normal.,Assignments,Neutral
+Infrastructure average.,Assignments,Neutral
+Faculty helps a lot.,Overall Experience,Positive
+Course is average.,Canteen,Neutral
+Canteen food is tasty.,Teaching Quality,Positive
+Hostel dirty.,Hostel,Negative
+Teacher is okay.,Library,Neutral
+Assignments are fair and educational.,Assignments,Positive
+Canteen food normal.,Teaching Quality,Neutral
+Best college experience.,Canteen,Positive
+Assignments too many and hard.,Overall Experience,Negative
+Exams are unfair.,Canteen,Negative
+Exams test real knowledge.,Infrastructure,Positive
+Library has all books.,Canteen,Positive
+No faculty support.,Course Content,Negative
+Exams standard.,Infrastructure,Neutral
+Faculty helps a lot.,Overall Experience,Positive
+Teacher is okay.,Canteen,Neutral
+No faculty support.,Faculty Support,Negative
+Assignments are fair and educational.,Exams,Positive
+Faculty helps a lot.,Canteen,Positive
+Worst experience.,Infrastructure,Negative
+Library okay.,Hostel,Neutral
+Teacher is okay.,Hostel,Neutral
+Canteen food is tasty.,Teaching Quality,Positive
+Infrastructure average.,Course Content,Neutral
+Teacher is okay.,Teaching Quality,Neutral
+Library lacks books.,Course Content,Negative
+"Great teacher, explains well.",Canteen,Positive
+Course is interesting and useful.,Teaching Quality,Positive
+Library lacks books.,Infrastructure,Negative
+Hostel dirty.,Canteen,Negative
+Hostel standard.,Teaching Quality,Neutral
+Library lacks books.,Infrastructure,Negative
+"Teacher is bad, no explanation.",Library,Negative
+Library has all books.,Faculty Support,Positive
+Exams are unfair.,Assignments,Negative
+Assignments normal.,Assignments,Neutral
+Exams are unfair.,Exams,Negative
+Canteen food bad.,Faculty Support,Negative
+Faculty support average.,Course Content,Neutral
+Best college experience.,Faculty Support,Positive
+Best college experience.,Assignments,Positive
+"Teacher is bad, no explanation.",Faculty Support,Negative
+Infrastructure average.,Course Content,Neutral
+Canteen food normal.,Infrastructure,Neutral
+Assignments are fair and educational.,Faculty Support,Positive
+Library okay.,Assignments,Neutral
+Exams standard.,Hostel,Neutral
+Library has all books.,Teaching Quality,Positive
+Assignments too many and hard.,Hostel,Negative
+Course is boring and useless.,Faculty Support,Negative
+Assignments too many and hard.,Course Content,Negative
+Exams test real knowledge.,Faculty Support,Positive
+Exams are unfair.,Teaching Quality,Negative
+Canteen food bad.,Hostel,Negative
+"Teacher is bad, no explanation.",Assignments,Negative
+Library lacks books.,Assignments,Negative
+Assignments normal.,Library,Neutral
+Course is average.,Library,Neutral
+"Teacher is bad, no explanation.",Infrastructure,Negative
+Assignments are fair and educational.,Infrastructure,Positive
+"Great teacher, explains well.",Exams,Positive
+Infrastructure average.,Teaching Quality,Neutral
+Faculty helps a lot.,Library,Positive
+Teacher is okay.,Infrastructure,Neutral
+"Teacher is bad, no explanation.",Infrastructure,Negative
+Good infrastructure.,Exams,Positive
+Assignments are fair and educational.,Canteen,Positive
+Library lacks books.,Course Content,Negative
+Hostel standard.,Overall Experience,Neutral
+Library lacks books.,Course Content,Negative
+Best college experience.,Canteen,Positive
+Hostel is clean.,Course Content,Positive
+Library has all books.,Teaching Quality,Positive
+Canteen food is tasty.,Canteen,Positive
+Faculty support average.,Overall Experience,Neutral
+Normal experience.,Hostel,Neutral
+Exams are unfair.,Canteen,Negative
+Assignments are fair and educational.,Teaching Quality,Positive
+Course is interesting and useful.,Canteen,Positive
+Library lacks books.,Course Content,Negative
+Library lacks books.,Assignments,Negative
+Teacher is okay.,Overall Experience,Neutral
+Library has all books.,Exams,Positive
+Poor infrastructure.,Infrastructure,Negative
+Library lacks books.,Infrastructure,Negative
+Assignments too many and hard.,Exams,Negative
+Course is interesting and useful.,Canteen,Positive
+"Great teacher, explains well.",Overall Experience,Positive
+Best college experience.,Hostel,Positive
+Best college experience.,Canteen,Positive
+Faculty helps a lot.,Infrastructure,Positive
+Best college experience.,Infrastructure,Positive
+Library lacks books.,Teaching Quality,Negative
+Poor infrastructure.,Faculty Support,Negative
+Canteen food normal.,Teaching Quality,Neutral
+Canteen food bad.,Infrastructure,Negative
+Assignments are fair and educational.,Assignments,Positive
+Good infrastructure.,Infrastructure,Positive
+Exams test real knowledge.,Teaching Quality,Positive
+Worst experience.,Infrastructure,Negative
+Canteen food bad.,Overall Experience,Negative
+Good infrastructure.,Exams,Positive
+Library has all books.,Canteen,Positive
+Exams standard.,Infrastructure,Neutral
+Worst experience.,Overall Experience,Negative
+Exams are unfair.,Teaching Quality,Negative
+Course is average.,Hostel,Neutral
+Exams standard.,Teaching Quality,Neutral
+Assignments too many and hard.,Hostel,Negative
+Assignments too many and hard.,Teaching Quality,Negative
+"Teacher is bad, no explanation.",Infrastructure,Negative
+Course is boring and useless.,Teaching Quality,Negative
+Canteen food bad.,Assignments,Negative
+Worst experience.,Teaching Quality,Negative
+Course is interesting and useful.,Overall Experience,Positive
+Exams test real knowledge.,Assignments,Positive
+Hostel dirty.,Overall Experience,Negative
+No faculty support.,Exams,Negative
+Faculty helps a lot.,Exams,Positive
+Teacher is okay.,Hostel,Neutral
+Course is boring and useless.,Assignments,Negative
+Hostel standard.,Teaching Quality,Neutral
+Infrastructure average.,Canteen,Neutral
+Canteen food bad.,Teaching Quality,Negative
+"Great teacher, explains well.",Faculty Support,Positive
+No faculty support.,Teaching Quality,Negative
+Assignments are fair and educational.,Library,Positive
+Faculty helps a lot.,Teaching Quality,Positive
+Canteen food is tasty.,Assignments,Positive
+Poor infrastructure.,Exams,Negative
+Faculty helps a lot.,Infrastructure,Positive
+Exams are unfair.,Exams,Negative
+Faculty support average.,Infrastructure,Neutral
+Best college experience.,Canteen,Positive
+Best college experience.,Overall Experience,Positive
+Course is average.,Infrastructure,Neutral
+Teacher is okay.,Faculty Support,Neutral
+Hostel is clean.,Library,Positive
+Best college experience.,Overall Experience,Positive
+Good infrastructure.,Course Content,Positive
+Teacher is okay.,Library,Neutral
+Canteen food normal.,Library,Neutral
+Exams are unfair.,Faculty Support,Negative
+Assignments normal.,Library,Neutral
+Normal experience.,Library,Neutral
+Assignments are fair and educational.,Overall Experience,Positive
+Worst experience.,Course Content,Negative
+Faculty helps a lot.,Exams,Positive
+Faculty support average.,Canteen,Neutral
+"Great teacher, explains well.",Teaching Quality,Positive
+Worst experience.,Library,Negative
+Good infrastructure.,Infrastructure,Positive
+Assignments are fair and educational.,Infrastructure,Positive
+Faculty helps a lot.,Exams,Positive
+"Teacher is bad, no explanation.",Teaching Quality,Negative
+Assignments too many and hard.,Infrastructure,Negative
+Best college experience.,Canteen,Positive
+Hostel is clean.,Hostel,Positive
+Exams test real knowledge.,Infrastructure,Positive
+Course is interesting and useful.,Overall Experience,Positive
+Library okay.,Infrastructure,Neutral
+Good infrastructure.,Teaching Quality,Positive
+Assignments too many and hard.,Exams,Negative
+Infrastructure average.,Library,Neutral
+Hostel dirty.,Faculty Support,Negative
+Poor infrastructure.,Course Content,Negative
+Library lacks books.,Canteen,Negative
+"Teacher is bad, no explanation.",Teaching Quality,Negative
+Faculty support average.,Infrastructure,Neutral
+Teacher is okay.,Library,Neutral
+Assignments too many and hard.,Teaching Quality,Negative
+Canteen food is tasty.,Teaching Quality,Positive
+Poor infrastructure.,Library,Negative
+Infrastructure average.,Infrastructure,Neutral
+Infrastructure average.,Canteen,Neutral
+Teacher is okay.,Overall Experience,Neutral
+"Teacher is bad, no explanation.",Infrastructure,Negative
+Exams test real knowledge.,Assignments,Positive
+Course is boring and useless.,Teaching Quality,Negative
+Best college experience.,Hostel,Positive
+Assignments too many and hard.,Course Content,Negative
+Library okay.,Course Content,Neutral
+Faculty helps a lot.,Infrastructure,Positive
+Canteen food is tasty.,Teaching Quality,Positive
+Course is boring and useless.,Infrastructure,Negative
+Course is average.,Assignments,Neutral
+Course is boring and useless.,Library,Negative
+Exams standard.,Assignments,Neutral
+Hostel dirty.,Faculty Support,Negative
+"Teacher is bad, no explanation.",Canteen,Negative
+Normal experience.,Infrastructure,Neutral
+Teacher is okay.,Hostel,Neutral
+Course is boring and useless.,Exams,Negative
+Assignments too many and hard.,Library,Negative
+Library lacks books.,Faculty Support,Negative
+Exams test real knowledge.,Hostel,Positive
+Assignments too many and hard.,Hostel,Negative
+Assignments too many and hard.,Course Content,Negative
+Course is average.,Assignments,Neutral
+Good infrastructure.,Overall Experience,Positive
+Faculty helps a lot.,Library,Positive
+Teacher is okay.,Overall Experience,Neutral
+No faculty support.,Overall Experience,Negative
+Faculty support average.,Overall Experience,Neutral
+"Great teacher, explains well.",Library,Positive
+Hostel standard.,Overall Experience,Neutral
+Exams are unfair.,Teaching Quality,Negative
+Worst experience.,Hostel,Negative
+Course is boring and useless.,Canteen,Negative
+Hostel is clean.,Overall Experience,Positive
+Canteen food normal.,Assignments,Neutral
+Assignments too many and hard.,Course Content,Negative
+Faculty helps a lot.,Assignments,Positive
+Best college experience.,Canteen,Positive
+Canteen food is tasty.,Canteen,Positive
+Faculty helps a lot.,Library,Positive
+Faculty helps a lot.,Teaching Quality,Positive
+Faculty helps a lot.,Exams,Positive
+Library has all books.,Course Content,Positive
+Hostel dirty.,Course Content,Negative
+Worst experience.,Teaching Quality,Negative
+Exams test real knowledge.,Faculty Support,Positive
+Hostel dirty.,Overall Experience,Negative
+"Teacher is bad, no explanation.",Library,Negative
+Library has all books.,Infrastructure,Positive
+Exams test real knowledge.,Library,Positive
+Canteen food normal.,Hostel,Neutral
+Hostel dirty.,Assignments,Negative
+Library okay.,Infrastructure,Neutral
+Exams are unfair.,Course Content,Negative
+Hostel standard.,Library,Neutral
+No faculty support.,Library,Negative
+Hostel dirty.,Course Content,Negative
+Good infrastructure.,Overall Experience,Positive
+Exams standard.,Library,Neutral
+Exams test real knowledge.,Assignments,Positive
+"Teacher is bad, no explanation.",Teaching Quality,Negative
+Library okay.,Overall Experience,Neutral
+Exams are unfair.,Infrastructure,Negative
+Course is interesting and useful.,Assignments,Positive
+Canteen food is tasty.,Hostel,Positive
+Hostel standard.,Overall Experience,Neutral
+Good infrastructure.,Course Content,Positive
+Hostel standard.,Faculty Support,Neutral
+"Teacher is bad, no explanation.",Library,Negative
+Course is average.,Infrastructure,Neutral
+Faculty support average.,Infrastructure,Neutral
+Assignments are fair and educational.,Course Content,Positive
+Library okay.,Teaching Quality,Neutral
+Infrastructure average.,Hostel,Neutral
+Good infrastructure.,Assignments,Positive
+Worst experience.,Assignments,Negative
+Best college experience.,Exams,Positive
+Hostel dirty.,Faculty Support,Negative
+Assignments normal.,Canteen,Neutral
+"Teacher is bad, no explanation.",Library,Negative
+Canteen food is tasty.,Faculty Support,Positive
+Hostel dirty.,Course Content,Negative
+Assignments too many and hard.,Hostel,Negative
+Canteen food normal.,Library,Neutral
+Exams test real knowledge.,Assignments,Positive
+Canteen food bad.,Teaching Quality,Negative
+Faculty support average.,Exams,Neutral
+Canteen food normal.,Teaching Quality,Neutral
+Library has all books.,Teaching Quality,Positive
+Normal experience.,Course Content,Neutral
+Exams test real knowledge.,Teaching Quality,Positive
+Hostel dirty.,Hostel,Negative
+Exams are unfair.,Infrastructure,Negative
+Assignments are fair and educational.,Course Content,Positive
+Worst experience.,Assignments,Negative
+Normal experience.,Infrastructure,Neutral
+Hostel dirty.,Hostel,Negative
+Worst experience.,Canteen,Negative
+No faculty support.,Hostel,Negative
+Exams test real knowledge.,Teaching Quality,Positive
+Infrastructure average.,Exams,Neutral
+"Teacher is bad, no explanation.",Hostel,Negative
+Assignments are fair and educational.,Overall Experience,Positive
+Canteen food normal.,Hostel,Neutral
+Good infrastructure.,Teaching Quality,Positive
+Library okay.,Overall Experience,Neutral
+Library okay.,Canteen,Neutral
+Good infrastructure.,Canteen,Positive
+Normal experience.,Faculty Support,Neutral
+Normal experience.,Exams,Neutral
+Exams test real knowledge.,Faculty Support,Positive
+Library okay.,Faculty Support,Neutral
+Course is boring and useless.,Course Content,Negative
+Assignments too many and hard.,Teaching Quality,Negative
+Canteen food is tasty.,Library,Positive
+Hostel dirty.,Exams,Negative
+Library has all books.,Teaching Quality,Positive
+Good infrastructure.,Overall Experience,Positive
+Exams test real knowledge.,Teaching Quality,Positive
+Library has all books.,Faculty Support,Positive
+Hostel is clean.,Library,Positive
+Canteen food is tasty.,Teaching Quality,Positive
+Assignments are fair and educational.,Assignments,Positive
+Hostel is clean.,Teaching Quality,Positive
+Assignments are fair and educational.,Assignments,Positive
+"Teacher is bad, no explanation.",Course Content,Negative
+Assignments too many and hard.,Course Content,Negative
+Canteen food is tasty.,Exams,Positive
+Normal experience.,Canteen,Neutral
+Course is average.,Overall Experience,Neutral
+Course is interesting and useful.,Teaching Quality,Positive
+"Teacher is bad, no explanation.",Canteen,Negative
+Hostel is clean.,Faculty Support,Positive
+Hostel dirty.,Canteen,Negative
+Good infrastructure.,Library,Positive
+Hostel standard.,Assignments,Neutral
+Hostel standard.,Course Content,Neutral
+Exams standard.,Hostel,Neutral
+Poor infrastructure.,Exams,Negative
+Canteen food normal.,Canteen,Neutral
+Canteen food is tasty.,Overall Experience,Positive
+Assignments are fair and educational.,Infrastructure,Positive
+Course is boring and useless.,Exams,Negative
+Infrastructure average.,Course Content,Neutral
+Course is interesting and useful.,Exams,Positive
+Exams are unfair.,Assignments,Negative
+Faculty helps a lot.,Infrastructure,Positive
+Assignments normal.,Course Content,Neutral
+Hostel standard.,Exams,Neutral
+Hostel standard.,Teaching Quality,Neutral
+Teacher is okay.,Canteen,Neutral
+Faculty helps a lot.,Course Content,Positive
+No faculty support.,Hostel,Negative
+Library has all books.,Canteen,Positive
+Course is interesting and useful.,Exams,Positive
+Library lacks books.,Canteen,Negative
+Worst experience.,Course Content,Negative
+Course is boring and useless.,Exams,Negative
+Library lacks books.,Teaching Quality,Negative
+Infrastructure average.,Overall Experience,Neutral
+Faculty helps a lot.,Overall Experience,Positive
+Course is average.,Library,Neutral
+Worst experience.,Faculty Support,Negative
+Worst experience.,Teaching Quality,Negative
+"Great teacher, explains well.",Course Content,Positive
+Assignments are fair and educational.,Assignments,Positive
+Hostel is clean.,Overall Experience,Positive
+Canteen food normal.,Exams,Neutral
+Course is boring and useless.,Hostel,Negative
+Library lacks books.,Canteen,Negative
+Teacher is okay.,Library,Neutral
+Exams test real knowledge.,Overall Experience,Positive
+"Teacher is bad, no explanation.",Assignments,Negative
+Course is boring and useless.,Course Content,Negative
+Hostel is clean.,Infrastructure,Positive
+Hostel dirty.,Teaching Quality,Negative
+Assignments too many and hard.,Overall Experience,Negative
+Assignments are fair and educational.,Assignments,Positive
+Assignments too many and hard.,Library,Negative
+"Great teacher, explains well.",Infrastructure,Positive
+Canteen food normal.,Teaching Quality,Neutral
+Hostel is clean.,Teaching Quality,Positive
+Infrastructure average.,Assignments,Neutral
+Library lacks books.,Teaching Quality,Negative
+Course is average.,Library,Neutral
+Worst experience.,Faculty Support,Negative
+Normal experience.,Faculty Support,Neutral
+Normal experience.,Canteen,Neutral
+Canteen food bad.,Infrastructure,Negative
+Assignments normal.,Infrastructure,Neutral
+Canteen food normal.,Hostel,Neutral
+Exams standard.,Course Content,Neutral
+Worst experience.,Canteen,Negative
+Hostel is clean.,Canteen,Positive
+Course is boring and useless.,Assignments,Negative
+Hostel dirty.,Assignments,Negative
+Canteen food normal.,Overall Experience,Neutral
+Library lacks books.,Hostel,Negative
+Teacher is okay.,Faculty Support,Neutral
+Course is average.,Overall Experience,Neutral
+Course is boring and useless.,Canteen,Negative
+Course is interesting and useful.,Canteen,Positive
+Exams test real knowledge.,Assignments,Positive
+Poor infrastructure.,Teaching Quality,Negative
+No faculty support.,Faculty Support,Negative
+Canteen food is tasty.,Overall Experience,Positive
+Teacher is okay.,Exams,Neutral
+Hostel dirty.,Assignments,Negative
+Good infrastructure.,Course Content,Positive
+Good infrastructure.,Faculty Support,Positive
+Faculty helps a lot.,Faculty Support,Positive
+Best college experience.,Hostel,Positive
+Library okay.,Infrastructure,Neutral
+Hostel standard.,Canteen,Neutral
+Exams test real knowledge.,Course Content,Positive
+Exams test real knowledge.,Exams,Positive
+Worst experience.,Library,Negative
+Faculty helps a lot.,Course Content,Positive
+Hostel standard.,Teaching Quality,Neutral
+Library okay.,Library,Neutral
+Assignments normal.,Canteen,Neutral
+Normal experience.,Exams,Neutral
+Teacher is okay.,Assignments,Neutral
+Assignments normal.,Hostel,Neutral
+No faculty support.,Library,Negative
+Infrastructure average.,Faculty Support,Neutral
+Hostel dirty.,Course Content,Negative
+Faculty helps a lot.,Assignments,Positive
+Normal experience.,Assignments,Neutral
+Faculty helps a lot.,Faculty Support,Positive
+Course is average.,Infrastructure,Neutral
+Library has all books.,Hostel,Positive
+Worst experience.,Hostel,Negative
+Good infrastructure.,Course Content,Positive
+Assignments are fair and educational.,Teaching Quality,Positive
+Hostel dirty.,Overall Experience,Negative
+"Teacher is bad, no explanation.",Course Content,Negative
+Hostel dirty.,Library,Negative
+Faculty helps a lot.,Teaching Quality,Positive
+Exams standard.,Faculty Support,Neutral
+Good infrastructure.,Library,Positive
+Canteen food bad.,Overall Experience,Negative
+Good infrastructure.,Overall Experience,Positive
+Exams test real knowledge.,Canteen,Positive
+Canteen food normal.,Course Content,Neutral
+"Great teacher, explains well.",Course Content,Positive
+Course is boring and useless.,Faculty Support,Negative
+Library okay.,Hostel,Neutral
+Normal experience.,Assignments,Neutral
+Infrastructure average.,Faculty Support,Neutral
+Exams standard.,Library,Neutral
+Teacher is okay.,Course Content,Neutral
+Library okay.,Library,Neutral
+Hostel is clean.,Teaching Quality,Positive
+Exams standard.,Course Content,Neutral
+Canteen food bad.,Assignments,Negative
+Assignments are fair and educational.,Teaching Quality,Positive
+Course is interesting and useful.,Overall Experience,Positive
+Teacher is okay.,Course Content,Neutral
+Canteen food bad.,Assignments,Negative
+Exams standard.,Canteen,Neutral
+Exams standard.,Course Content,Neutral
+Assignments are fair and educational.,Library,Positive
+Hostel standard.,Teaching Quality,Neutral
+Infrastructure average.,Infrastructure,Neutral
+Faculty helps a lot.,Exams,Positive
+Teacher is okay.,Infrastructure,Neutral
+Course is average.,Overall Experience,Neutral
+Faculty helps a lot.,Assignments,Positive
+Hostel is clean.,Hostel,Positive
+Infrastructure average.,Faculty Support,Neutral
+Course is average.,Hostel,Neutral
+Good infrastructure.,Exams,Positive
+Assignments normal.,Hostel,Neutral
+Faculty support average.,Exams,Neutral
+Exams test real knowledge.,Canteen,Positive
+No faculty support.,Exams,Negative
+Poor infrastructure.,Library,Negative
+Teacher is okay.,Course Content,Neutral
+Course is boring and useless.,Hostel,Negative
+Faculty helps a lot.,Library,Positive
+Faculty support average.,Teaching Quality,Neutral
+Assignments normal.,Hostel,Neutral
+Faculty helps a lot.,Hostel,Positive
+Exams are unfair.,Library,Negative
+Course is boring and useless.,Teaching Quality,Negative
+"Teacher is bad, no explanation.",Teaching Quality,Negative
+"Great teacher, explains well.",Faculty Support,Positive
+Canteen food is tasty.,Exams,Positive
+Normal experience.,Course Content,Neutral
+Course is average.,Overall Experience,Neutral
+"Great teacher, explains well.",Overall Experience,Positive
+Assignments too many and hard.,Hostel,Negative
+No faculty support.,Library,Negative
+No faculty support.,Canteen,Negative
